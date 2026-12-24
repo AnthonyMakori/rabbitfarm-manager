@@ -3,7 +3,8 @@ const API_BASE_URL = (
 ).replace(/\/+$/, "");
 
 // Base server origin, used to build full rabbit photo URLs.
-const API_ORIGIN = new URL(API_BASE_URL).origin;
+const API_ORIGIN =
+  process.env.NEXT_PUBLIC_API_ORIGIN || "http://127.0.0.1:8000";
 
 // Rabbit categories.
 export type RabbitCategory = "breeding" | "growing" | "kit";

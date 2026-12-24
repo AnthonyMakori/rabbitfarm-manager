@@ -13,7 +13,7 @@ export default function NewRabbitPage() {
         <div className="min-w-0 flex-1">
           <AppHeader />
 
-          <main className="mx-auto max-w-[1600px] p-5 sm:p-8">
+          <main className="mx-auto max-w-[1600px] p-5 sm:p-8 ml-64">
             <div className="mb-8">
               <p className="text-sm font-medium text-green-700">
                 RABBIT MANAGEMENT
